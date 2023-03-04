@@ -13,6 +13,6 @@ Użytkownicy mogą wyszukiwać notatki według słów kluczowych lub fraz. Wyszu
 
 Technologie wykorzystane w aplikacji
 
-Aplikacja została zbudowana z wykorzystaniem następujących technologii:
+Aplikacja prawdopodobnie zostanie zbudowana z wykorzystaniem następujących technologii:
     HTML, CSS, JavaScript - frontend aplikacji został napisany w HTML, CSS i JavaScript, korzystając z bibliotek takich jak Bootstrap.
     Baza danych - dane aplikacji są przechowywane w relacyjnej bazie danych, z wykorzystaniem języka SQL.
