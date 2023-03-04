@@ -1,15 +1,16 @@
 # Aplikacja do zarządzania notatkami studenckimi
 
-Aplikacja do zarządzania notatkami studenckimi to aplikacja webowa umożliwiająca tworzenie, edycję i udostępnianie notatek dla studentów. Pozwala ona użytkownikom na łatwe przechowywanie notatek w jednym miejscu, sortowanie ich i wyszukiwanie według różnych kryteriów.
-Funkcje aplikacji
+Aplikacja do zarządzania notatkami studenckimi będzie aplikacją webową umożliwiającą tworzenie, edycję i udostępnianie notatek dla studentów. Będzie ona umożliwiać łatwe przechowywanie notatek w jednym miejscu, sortowanie ich i wyszukiwanie według różnych kryteriów.
 
-Użytkownicy mogą tworzyć nowe notatki oraz edytować istniejące notatki. Notatki można formatować za pomocą prostego edytora tekstu, który umożliwia dodawanie nagłówków, list, tabel i innych elementów.
+Funkcje aplikacji będą obejmować:
 
-Użytkownicy mogą udostępniać swoje notatki innym użytkownikom aplikacji, co ułatwia współpracę i naukę w grupie. Udostępnione notatki można edytować, ale tylko przez użytkowników, którzy otrzymali uprawnienia do edycji.
+    Tworzenie i edycję notatek - Użytkownicy będą mogli tworzyć nowe notatki oraz edytować istniejące notatki. Notatki będzie można formatować za pomocą prostego edytora tekstu, który umożliwi dodawanie nagłówków, list, tabel i innych elementów.
 
-Notatki można sortować według różnych kryteriów, takich jak data utworzenia, tytuł notatki, kategoria lub oznaczenie. Dzięki temu użytkownicy mogą łatwiej odnaleźć potrzebne notatki.
+    Udostępnianie notatek - Użytkownicy będą mogli udostępniać swoje notatki innym użytkownikom aplikacji, co ułatwi współpracę i naukę w grupie. Udostępnione notatki będzie można edytować, ale tylko przez użytkowników, którzy otrzymali uprawnienia do edycji.
 
-Użytkownicy mogą wyszukiwać notatki według słów kluczowych lub fraz. Wyszukiwanie notatek jest szybkie i dokładne, co umożliwia szybkie odnalezienie potrzebnej informacji.
+    Sortowanie notatek - Notatki będzie można sortować według różnych kryteriów, takich jak data utworzenia, tytuł notatki, kategoria lub oznaczenie. Dzięki temu użytkownicy będą mogli łatwiej odnaleźć potrzebne notatki.
+
+    Wyszukiwanie notatek - Użytkownicy będą mogli wyszukiwać notatki według słów kluczowych lub fraz. Wyszukiwanie notatek będzie szybkie i dokładne, co umożliwi szybkie odnalezienie potrzebnej informacji.
 
 Technologie wykorzystane w aplikacji
 
